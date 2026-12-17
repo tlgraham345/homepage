@@ -6,7 +6,7 @@ services:
     image: ghcr.io/gethomepage/homepage:latest
     container_name: homepage
     environment:
-      - HOMEPAGE_ALLOWED_HOSTS: 192.168.1.146:4000 # required, may need port. See gethomepage.dev/installation/#homepage_allowed_hosts
+      HOMEPAGE_ALLOWED_HOSTS: 192.168.1.146 # required, may need port. See gethomepage.dev/installation/#homepage_allowed_hosts
       - PUID=1000
       - PGID=1000
     expose:
